@@ -3,6 +3,7 @@ import express from 'express'
 import dotenv from 'dotenv'
 import * as cors from 'cors';
 import {connectDatabase} from './src/config/database.js'
+import {errorHandler} from './src/middleware/errorHandler.js'
 dotenv.config();
 connectDatabase();
 
@@ -10,6 +11,7 @@ const app = express();
 
 // middlewares 
 app.use(express.json());
+app.use(errorHandler);
 // app.use(cors());
 
 const port = process.env.PORT || 5000;
