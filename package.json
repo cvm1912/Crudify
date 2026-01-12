@@ -4,7 +4,9 @@
   "description": "crud using node, express and postgress",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":" node index.js",
+    "dev":" nodemon index.js"
   },
   "repository": {
     "type": "git",
@@ -13,13 +15,15 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/cvm1912/Crudify/issues"
   },
   "homepage": "https://github.com/cvm1912/Crudify#readme",
   "dependencies": {
+    "dotenv": "^17.2.3",
     "express": "^5.2.1",
+    "nodemon": "^3.1.11",
     "pg": "^8.16.3"
   }
 }
